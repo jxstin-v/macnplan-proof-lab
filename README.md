@@ -1,6 +1,6 @@
 # Which photo did the client pick?
 
-> “Ridgeline looks great. Can we get 004, 017 and 023? Use the pink mountain with the sailboat for the cover.”
+> “Ridgeline, first delivery. Edit 004, 017 and 023. Cover is the pink mountain with the sailboat.”
 
 You have two contact sheets, 25 camera files and a client waiting on three edits. Can you identify the three originals without sending the wrong frame? Try it with a class, a studio assistant or your own proofing workflow. You can do the entire exercise in a browser.
 
@@ -17,10 +17,10 @@ You have two contact sheets, 25 camera files and a client waiting on three edits
 
 For a hands-on run, [get the practice files](https://github.com/jxstin-v/macnplan-proof-lab/releases/tag/ridgeline-1). One archive contains 25 generated originals including one deliberate duplicate. The second is a real client export with 24 JPEGs and two labelled contact sheets. No app or account is required to review the samples.
 
-## About this kit
+## Try it on a Mac
 
-We make [Mac ’n Plan](https://macnplan.pages.dev/), a Mac menu bar utility. We made these landscapes specifically for this exercise and ran them through its Client proof pack workflow. The CSV is a teaching aid we made from the verified matches. The app keeps a saved lookup encrypted on the Mac.
+[Can you still find all three originals tomorrow?](https://github.com/jxstin-v/macnplan-proof-lab/issues/1) Create a proof pack, save the private lookup and check the picks a day later. The practice CSV is a teaching aid. The app saves an encrypted lookup on the Mac.
 
-[See the Finder walkthrough](https://macnplan.pages.dev/guides/numbered-photo-proofs/) if you want to try the workflow yourself. The free personal preview requires Apple silicon and macOS 26 or later. It is locally signed and hasn't been notarized by Apple. macOS may block it. Usage reporting starts off.
+[Mac ’n Plan](https://macnplan.pages.dev/) is a free personal preview for Apple silicon and macOS 26+. It’s locally signed and unnotarized. macOS may block it. Usage reporting starts off.
 
-**Photographers and educators** — Where did you hesitate? Did your usual process handle the duplicate or the second sheet differently? [Tell Justin privately](https://macnplan.pages.dev/guides/numbered-photo-proofs/#feedback) or [open a discussion about the exercise](https://github.com/jxstin-v/macnplan-proof-lab/issues). Issues are public. Use the sample numbers only and keep client files, paths and personal details private.
+[Send private feedback](https://macnplan.pages.dev/guides/numbered-photo-proofs/#feedback) or [report a problem with the exercise](https://github.com/jxstin-v/macnplan-proof-lab/issues). GitHub issues are public. Use only the sample numbers.

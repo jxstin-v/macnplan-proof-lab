@@ -10,6 +10,6 @@ Pick three images from [001–020](sheet-1.jpg) and [021–024](sheet-2.jpg). Re
 
 ### Reusable message for photographers
 
-> Here are your proofs for [project and date]. Please reply with the project name and the numbers under your favourite frames. If one is for the cover, tell me which number and how you plan to use it. Send your picks by [date]. These small previews are for choosing images. I'll prepare the final files separately.
+> [Project and date] — Reply by [date] with the project name and proof numbers. Mark the cover and any crop requests. Final files follow separately.
 
-Before sending real proofs, check every frame for anything private, confirm the reply date leaves time to retrieve the originals and keep the studio lookup out of the client folder.
+Keep the studio lookup private. Check the sheets before sharing and allow time to retrieve the originals before the lookup expires.
