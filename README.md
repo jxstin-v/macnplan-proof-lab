@@ -4,7 +4,7 @@
 
 You have two contact sheets, 25 camera files and a client waiting on three edits. Can you identify the three originals without sending the wrong frame? Try it with a class, a studio assistant or your own proofing workflow. You can do the entire exercise in a browser.
 
-**[Try the interactive proof lookup](https://macnplan.pages.dev/guides/numbered-photo-proofs/#proof-lab)** · [Client instructions](client/README.md) · [Studio answer key](studio/README.md)
+**[Try the interactive proof lookup](https://macnplan.pages.dev/guides/numbered-photo-proofs/#proof-lab)** · [Ten-minute lesson for pairs](lesson.md) · [Client instructions](client/README.md) · [Studio answer key](studio/README.md)
 
 <a href="client/sheet-1.jpg"><img alt="First contact sheet for Ridgeline. Four columns of labelled landscapes, including a sailboat with a pink mountain at the bottom left." src="client/sheet-1.jpg" width="420"></a>
 <a href="client/sheet-2.jpg"><img alt="Second contact sheet with four more illustrations, numbered 021 to 024." src="client/sheet-2.jpg" width="420"></a>
@@ -23,4 +23,4 @@ We make [Mac ’n Plan](https://macnplan.pages.dev/), a Mac menu bar utility. We
 
 [See the Finder walkthrough](https://macnplan.pages.dev/guides/numbered-photo-proofs/) if you want to try the workflow yourself. The free personal preview requires Apple silicon and macOS 26 or later. It is locally signed and hasn't been notarized by Apple. macOS may block it. Usage reporting starts off.
 
-**Photographers and educators** — Where did you hesitate? Did your usual process handle the duplicate or the second sheet differently? [Leave feedback about the exercise](https://github.com/jxstin-v/macnplan-proof-lab/issues). Issues are public. Use the sample numbers only and keep client files, paths and personal details private.
+**Photographers and educators** — Where did you hesitate? Did your usual process handle the duplicate or the second sheet differently? [Tell Justin privately](https://macnplan.pages.dev/guides/numbered-photo-proofs/#feedback) or [open a discussion about the exercise](https://github.com/jxstin-v/macnplan-proof-lab/issues). Issues are public. Use the sample numbers only and keep client files, paths and personal details private.
